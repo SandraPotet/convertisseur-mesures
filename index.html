@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Convertisseur d'unités de mesure </title>
+    <meta charset="utf-8">
+    <meta name="description" content="Convertisseur d'unités de mesure : longueur, masse, température.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Convertisseur d'unités de mesure</h1>
+
+        <div id="type-group">
+            <label for="typeMesure">Type de mesure :</label>
+            <select id="typeMesure">
+                <option value="choisir">-- Choisir --</option>
+                <option value="longueur">Longueur</option>
+                <option value="masse">Masse</option>
+                <option value="temperature">Température</option>
+            </select>
+        </div>
+
+        <div id="blocUnites" style="display: none;">
+            <div class="valeur-group">
+                <div>
+                    <label for="valeurSource">Valeur :</label>
+                    <input type="number" id="valeurSource" placeholder="0">
+                </div>
+                <div>
+                    <label for="valeurCible">Résultat :</label>
+                    <input type="number" id="valeurCible" readonly>
+                </div>
+            </div>
+
+            <div class="unites-group">
+                <div>
+                    <label for="uniteSource">Unité source :</label>
+                    <select id="uniteSource"></select>
+                </div>
+                <button id="inverseUnitesBtn">⇄</button>
+                <div>
+                    <label for="uniteCible">Unité cible :</label>
+                    <select id="uniteCible"></select>
+                </div>
+            </div>
+
+            <button id="convertirBtn">Convertir</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
